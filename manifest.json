@@ -1,0 +1,27 @@
+{
+    "name": "FastVirustotal",
+    "version": "1.0.0",
+    "description": "Quickly Check if Link is safe",
+    "manifest_version": 3,
+    "author": "Adam Croft",
+    "permissions": [
+        "activeTab"
+    ],
+    "icons": {
+            "16": "./media/icon.png",
+            "32": "./media/icon.png",
+            "64": "./media/icon.png",
+            "128": "./media/icon.png"
+    },
+    "action": {
+        "default_popup": "./src/page/index.html"
+        
+    },
+
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["./src/main.js"]
+        }
+    ]
+}
